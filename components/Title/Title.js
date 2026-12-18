@@ -1,12 +1,15 @@
 import React from 'react';
 import { Text } from 'react-native';
+import style from './style';
+import PropTypes from 'prop-types';
 
 const Title = props => {
-  return <Text style={{ fontSize: 24, color: '#022150' }}>{props.title}</Text>;
+  return <Text style={style.title}>{props.title}</Text>;
+  // return null;
 };
 
-// Title.propTypes = {
-//   title: PropTypes.string.isRequired
-// };
+Title.propTypes = {
+  title: PropTypes.string.isRequired,
+};
 
 export default Title;
